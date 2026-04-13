@@ -47,7 +47,7 @@
 
 ```bash
 # 克隆仓库
-git clone <your-repo-url>
+git clone https://github.com/Pla-Yer/DeepSeel_Cli_Agent.git
 cd DeepSeel_Cli_Agent
 
 # 安装依赖
